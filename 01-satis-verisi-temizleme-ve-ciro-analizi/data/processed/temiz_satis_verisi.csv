@@ -1,0 +1,193 @@
+"Siparis_ID","Siparis_Tarihi","Musteri_Adi","Sehir","Urun_Kodu","Adet","Birim_Fiyat","Indirim_Orani","Durum","Odeme_Yontemi","Urun_Kodu (Right)","Urun_Adi","Kategori","Birim_Maliyet_TL","Net_Ciro"
+"SIP-10228","2025-09-09","Elif Aydın","Bilinmiyor","URN-102",1,1890,10,"Tamamlandı","Havale/EFT","URN-102","Mekanik Klavye","Elektronik",1100,1701
+"SIP-10230","2026-09-02","Mert Aksoy","Ankara","URN-107",1,2490,0,"İade","Kredi Kartı","URN-107","Filtre Kahve Makinesi","Ev Aletleri",1400,2490
+"SIP-10041","2026-07-03","Burak Arslan","Bursa","URN-107",4,2490,0,"Bilinmiyor","Cüzdan","URN-107","Filtre Kahve Makinesi","Ev Aletleri",1400,9960
+"SIP-10128","2026-04-03","Büşra Kılıç","Antalya","URN-101",3,1450,20,"Tamamlandı","Cüzdan","URN-101","Kablosuz Kulaklık","Elektronik",850,3480
+"SIP-10144","2025-07-17","Ayşe Demir","İstanbul","URN-112",4,2850,5,"Tamamlandı","Cüzdan","URN-112","Kitaplık","Mobilya",1600,10830
+"SIP-10082","2026-11-27","Elif Aydın","Bursa","URN-101",3,1450,0,"Tamamlandı","Bilinmiyor","URN-101","Kablosuz Kulaklık","Elektronik",850,4350
+"SIP-10129","2026-07-12","Elif Aydın","İstanbul","URN-101",4,1450,0,"Bilinmiyor","Havale/EFT","URN-101","Kablosuz Kulaklık","Elektronik",850,5800
+"SIP-10052","2025-04-17","Oğuzhan Kurt","Bursa","URN-109",6,950,0,"Tamamlandı","Havale/EFT","URN-109","Sırt Çantası","Aksesuar",450,5700
+"SIP-10185","2025-12-05","Deniz Polat","İstanbul","URN-102",3,1890,20,"İptal","Bilinmiyor","URN-102","Mekanik Klavye","Elektronik",1100,4536
+"SIP-10073","2026-07-18","Burak Arslan","İstanbul","URN-110",3,590,15,"Tamamlandı","Bilinmiyor","URN-110","Laptop Standı","Aksesuar",280,1504.5
+"SIP-10033","2026-11-03","Mert Aksoy","İstanbul","URN-112",6,2850,10,"İptal","Kredi Kartı","URN-112","Kitaplık","Mobilya",1600,15390
+"SIP-10077","2025-05-15","Ahmet Yılmaz","İstanbul","URN-104",3,5400,20,"Tamamlandı","Kredi Kartı","URN-104","Ergonomik Ofis Sandalyesi","Mobilya",3100,12960
+"SIP-10142","2026-05-05","Deniz Polat","İstanbul","URN-107",3,2490,0,"İptal","Kapıda Ödeme","URN-107","Filtre Kahve Makinesi","Ev Aletleri",1400,7470
+"SIP-10107","2025-08-13","Elif Aydın","Bilinmiyor","URN-104",2,5400,10,"Beklemede","Kredi Kartı","URN-104","Ergonomik Ofis Sandalyesi","Mobilya",3100,9720
+"SIP-10157","2026-03-11","Zeynep Çelik","İstanbul","URN-112",6,2850,0,"İade","Kapıda Ödeme","URN-112","Kitaplık","Mobilya",1600,17100
+"SIP-10210","2025-04-07","Deniz Polat","Antalya","URN-105",6,3950,20,"İade","Bilinmiyor","URN-105","Çalışma Masası","Mobilya",2200,18960
+"SIP-10203","2025-07-20","Deniz Polat","Bursa","URN-110",3,590,5,"Tamamlandı","Kredi Kartı","URN-110","Laptop Standı","Aksesuar",280,1681.5
+"SIP-10204","2025-05-08","Deniz Polat","İstanbul","URN-109",5,950,0,"İade","Cüzdan","URN-109","Sırt Çantası","Aksesuar",450,4750
+"SIP-10083","2026-08-27","Fatma Şahin","İstanbul","URN-101",4,1450,0,"İptal","Kredi Kartı","URN-101","Kablosuz Kulaklık","Elektronik",850,5800
+"SIP-10138","2026-08-14","Mert Aksoy","Bilinmiyor","URN-103",6,3200,20,"Tamamlandı","Bilinmiyor","URN-103","Akıllı Saat","Elektronik",1900,15360
+"SIP-10151","2026-05-24","Elif Aydın","Antalya","URN-107",3,2490,10,"Tamamlandı","Havale/EFT","URN-107","Filtre Kahve Makinesi","Ev Aletleri",1400,6723
+"SIP-10011","2026-02-17","Burak Arslan","İstanbul","URN-106",5,640,15,"Tamamlandı","Kredi Kartı","URN-106","Masa Lambası","Aydınlatma",320,2720
+"SIP-10051","2026-07-22","Ahmet Yılmaz","İzmir","URN-103",3,3200,10,"İptal","Kredi Kartı","URN-103","Akıllı Saat","Elektronik",1900,8640
+"SIP-10057","2026-07-03","Elif Aydın","Bilinmiyor","URN-111",5,1250,0,"Tamamlandı","Kredi Kartı","URN-111","Bluetooth Hoparlör","Elektronik",650,6250
+"SIP-10181","2025-08-13","Selin Yıldız","İstanbul","URN-111",1,1250,20,"Tamamlandı","Bilinmiyor","URN-111","Bluetooth Hoparlör","Elektronik",650,1000
+"SIP-10027","2025-12-03","Ayşe Demir","İzmir","URN-110",1,590,0,"Tamamlandı","Kredi Kartı","URN-110","Laptop Standı","Aksesuar",280,590
+"SIP-10120","2025-07-10","Deniz Polat","Ankara","URN-110",1,590,5,"İptal","Bilinmiyor","URN-110","Laptop Standı","Aksesuar",280,560.5
+"SIP-10081","2026-11-28","Deniz Polat","İstanbul","URN-107",4,2490,10,"İade","Kapıda Ödeme","URN-107","Filtre Kahve Makinesi","Ev Aletleri",1400,8964
+"SIP-10007","2026-06-02","Mehmet Kaya","Ankara","URN-110",6,590,15,"Tamamlandı","Havale/EFT","URN-110","Laptop Standı","Aksesuar",280,3009
+"SIP-10103","2026-12-10","Mert Aksoy","Ankara","URN-102",5,1890,10,"Beklemede","Bilinmiyor","URN-102","Mekanik Klavye","Elektronik",1100,8505
+"SIP-10050","2026-09-20","Oğuzhan Kurt","Antalya","URN-105",1,3950,15,"İade","Cüzdan","URN-105","Çalışma Masası","Mobilya",2200,3357.5
+"SIP-10149","2026-04-17","Zeynep Çelik","İzmir","URN-106",5,640,15,"İade","Kapıda Ödeme","URN-106","Masa Lambası","Aydınlatma",320,2720
+"SIP-10044","2025-08-05","Emre Koç","İzmir","URN-106",4,640,15,"Tamamlandı","Bilinmiyor","URN-106","Masa Lambası","Aydınlatma",320,2176
+"SIP-10094","2026-09-19","Oğuzhan Kurt","İzmir","URN-111",6,1250,15,"Tamamlandı","Kredi Kartı","URN-111","Bluetooth Hoparlör","Elektronik",650,6375
+"SIP-10104","2025-03-21","Can Öztürk","Ankara","URN-104",6,5400,15,"İptal","Bilinmiyor","URN-104","Ergonomik Ofis Sandalyesi","Mobilya",3100,27540
+"SIP-10215","2025-08-27","Zeynep Çelik","Bursa","URN-108",2,480,10,"Tamamlandı","Bilinmiyor","URN-108","Termos 500ml","Ev Aletleri",210,864
+"SIP-10174","2025-12-20","Elif Aydın","Antalya","URN-106",5,640,15,"İptal","Kapıda Ödeme","URN-106","Masa Lambası","Aydınlatma",320,2720
+"SIP-10116","2026-03-17","Elif Aydın","Bursa","URN-106",4,640,0,"Tamamlandı","Havale/EFT","URN-106","Masa Lambası","Aydınlatma",320,2560
+"SIP-10038","2025-08-17","Elif Aydın","İstanbul","URN-108",5,480,15,"İade","Bilinmiyor","URN-108","Termos 500ml","Ev Aletleri",210,2040
+"SIP-10055","2026-09-25","Burak Arslan","İzmir","URN-104",6,5400,5,"İptal","Havale/EFT","URN-104","Ergonomik Ofis Sandalyesi","Mobilya",3100,30780
+"SIP-10140","2026-03-28","Mert Aksoy","Ankara","URN-103",4,3200,0,"İptal","Cüzdan","URN-103","Akıllı Saat","Elektronik",1900,12800
+"SIP-10047","2025-12-24","Selin Yıldız","İstanbul","URN-110",6,590,10,"Tamamlandı","Cüzdan","URN-110","Laptop Standı","Aksesuar",280,3186
+"SIP-10064","2026-07-12","Fatma Şahin","Ankara","URN-106",6,640,20,"Tamamlandı","Kapıda Ödeme","URN-106","Masa Lambası","Aydınlatma",320,3072
+"SIP-10207","2026-04-09","Ece Özdemir","Antalya","URN-112",5,2850,0,"Bilinmiyor","Cüzdan","URN-112","Kitaplık","Mobilya",1600,14250
+"SIP-10025","2025-09-24","Selin Yıldız","Bilinmiyor","URN-104",6,5400,10,"Tamamlandı","Kredi Kartı","URN-104","Ergonomik Ofis Sandalyesi","Mobilya",3100,29160
+"SIP-10160","2026-05-21","Elif Aydın","Ankara","URN-103",5,3200,15,"Bilinmiyor","Cüzdan","URN-103","Akıllı Saat","Elektronik",1900,13600
+"SIP-10135","2026-02-10","Burak Arslan","Ankara","URN-103",1,3200,0,"İade","Kredi Kartı","URN-103","Akıllı Saat","Elektronik",1900,3200
+"SIP-10067","2025-04-26","Burak Arslan","İstanbul","URN-109",1,950,0,"Tamamlandı","Kapıda Ödeme","URN-109","Sırt Çantası","Aksesuar",450,950
+"SIP-10220","2025-08-22","Fatma Şahin","İstanbul","URN-102",4,1890,0,"Tamamlandı","Bilinmiyor","URN-102","Mekanik Klavye","Elektronik",1100,7560
+"SIP-10195","2025-11-09","Büşra Kılıç","İstanbul","URN-108",4,480,15,"İptal","Kredi Kartı","URN-108","Termos 500ml","Ev Aletleri",210,1632
+"SIP-10139","2025-09-12","Elif Aydın","Bursa","URN-102",1,1890,20,"İptal","Kredi Kartı","URN-102","Mekanik Klavye","Elektronik",1100,1512
+"SIP-10087","2025-04-19","Burak Arslan","Antalya","URN-104",2,5400,10,"Tamamlandı","Kredi Kartı","URN-104","Ergonomik Ofis Sandalyesi","Mobilya",3100,9720
+"SIP-10148","2025-04-04","Mert Aksoy","Bursa","URN-103",5,3200,0,"Beklemede","Kredi Kartı","URN-103","Akıllı Saat","Elektronik",1900,16000
+"SIP-10110","2025-10-03","Selin Yıldız","Bilinmiyor","URN-112",6,2850,20,"İade","Bilinmiyor","URN-112","Kitaplık","Mobilya",1600,13680
+"SIP-10049","2025-06-21","Ahmet Yılmaz","İstanbul","URN-107",4,2490,20,"İade","Havale/EFT","URN-107","Filtre Kahve Makinesi","Ev Aletleri",1400,7968
+"SIP-10017","2026-01-04","Fatma Şahin","Ankara","URN-104",4,5400,0,"İptal","Bilinmiyor","URN-104","Ergonomik Ofis Sandalyesi","Mobilya",3100,21600
+"SIP-10200","2025-11-11","Elif Aydın","Antalya","URN-103",4,3200,0,"İptal","Bilinmiyor","URN-103","Akıllı Saat","Elektronik",1900,12800
+"SIP-10015","2025-04-02","Mert Aksoy","İstanbul","URN-109",2,950,20,"İade","Kapıda Ödeme","URN-109","Sırt Çantası","Aksesuar",450,1520
+"SIP-10054","2025-04-09","Mert Aksoy","İstanbul","URN-112",2,2850,10,"Beklemede","Cüzdan","URN-112","Kitaplık","Mobilya",1600,5130
+"SIP-10176","2026-12-19","Can Öztürk","Ankara","URN-106",2,640,10,"Tamamlandı","Bilinmiyor","URN-106","Masa Lambası","Aydınlatma",320,1152
+"SIP-10111","2025-03-11","Zeynep Çelik","İzmir","URN-101",2,1450,5,"Tamamlandı","Kredi Kartı","URN-101","Kablosuz Kulaklık","Elektronik",850,2755
+"SIP-10085","2025-06-23","Ece Özdemir","Ankara","URN-106",5,640,0,"İptal","Havale/EFT","URN-106","Masa Lambası","Aydınlatma",320,3200
+"SIP-10166","2026-01-01","Burak Arslan","Bursa","URN-109",4,950,5,"Tamamlandı","Bilinmiyor","URN-109","Sırt Çantası","Aksesuar",450,3610
+"SIP-10005","2026-07-04","Deniz Polat","Ankara","URN-106",6,640,20,"İade","Kredi Kartı","URN-106","Masa Lambası","Aydınlatma",320,3072
+"SIP-10009","2025-03-04","Mehmet Kaya","İzmir","URN-107",3,2490,0,"İade","Bilinmiyor","URN-107","Filtre Kahve Makinesi","Ev Aletleri",1400,7470
+"SIP-10127","2025-05-14","Büşra Kılıç","İzmir","URN-109",1,950,15,"Tamamlandı","Kredi Kartı","URN-109","Sırt Çantası","Aksesuar",450,807.5
+"SIP-10208","2025-06-27","Burak Arslan","Ankara","URN-107",2,2490,15,"Tamamlandı","Havale/EFT","URN-107","Filtre Kahve Makinesi","Ev Aletleri",1400,4233
+"SIP-10235","2025-12-15","Fatma Şahin","Antalya","URN-103",5,3200,5,"Tamamlandı","Havale/EFT","URN-103","Akıllı Saat","Elektronik",1900,15200
+"SIP-10122","2025-06-25","Deniz Polat","Antalya","URN-106",6,640,5,"Bilinmiyor","Kredi Kartı","URN-106","Masa Lambası","Aydınlatma",320,3648
+"SIP-10165","2026-07-15","Burak Arslan","İstanbul","URN-111",5,1250,0,"Tamamlandı","Bilinmiyor","URN-111","Bluetooth Hoparlör","Elektronik",650,6250
+"SIP-10066","2026-10-12","Ayşe Demir","Ankara","URN-105",4,3950,0,"İade","Cüzdan","URN-105","Çalışma Masası","Mobilya",2200,15800
+"SIP-10031","2025-06-18","Emre Koç","Ankara","URN-110",1,590,15,"İptal","Cüzdan","URN-110","Laptop Standı","Aksesuar",280,501.5
+"SIP-10213","2025-10-11","Ece Özdemir","Bilinmiyor","URN-111",5,1250,5,"İptal","Havale/EFT","URN-111","Bluetooth Hoparlör","Elektronik",650,5937.5
+"SIP-10058","2025-07-18","Büşra Kılıç","Bursa","URN-108",4,480,20,"Beklemede","Kredi Kartı","URN-108","Termos 500ml","Ev Aletleri",210,1536
+"SIP-10008","2026-04-05","Oğuzhan Kurt","Antalya","URN-107",2,2490,0,"Tamamlandı","Bilinmiyor","URN-107","Filtre Kahve Makinesi","Ev Aletleri",1400,4980
+"SIP-10090","2026-11-28","Ahmet Yılmaz","İstanbul","URN-108",1,480,0,"Tamamlandı","Havale/EFT","URN-108","Termos 500ml","Ev Aletleri",210,480
+"SIP-10159","2025-05-11","Deniz Polat","Ankara","URN-101",2,1450,10,"Beklemede","Kredi Kartı","URN-101","Kablosuz Kulaklık","Elektronik",850,2610
+"SIP-10224","2026-07-02","Oğuzhan Kurt","Bursa","URN-112",5,2850,15,"Tamamlandı","Cüzdan","URN-112","Kitaplık","Mobilya",1600,12112.5
+"SIP-10143","2026-09-25","Fatma Şahin","İstanbul","URN-102",3,1890,10,"Tamamlandı","Cüzdan","URN-102","Mekanik Klavye","Elektronik",1100,5103
+"SIP-10072","2025-01-15","Can Öztürk","İstanbul","URN-108",5,480,10,"İade","Bilinmiyor","URN-108","Termos 500ml","Ev Aletleri",210,2160
+"SIP-10232","2025-05-19","Deniz Polat","Antalya","URN-108",6,480,5,"Tamamlandı","Kredi Kartı","URN-108","Termos 500ml","Ev Aletleri",210,2736
+"SIP-10212","2026-11-19","Büşra Kılıç","Bursa","URN-102",1,1890,10,"İptal","Kapıda Ödeme","URN-102","Mekanik Klavye","Elektronik",1100,1701
+"SIP-10163","2026-07-17","Ayşe Demir","Antalya","URN-108",1,480,5,"İade","Kredi Kartı","URN-108","Termos 500ml","Ev Aletleri",210,456
+"SIP-10068","2026-05-23","Ahmet Yılmaz","Bursa","URN-104",2,5400,5,"Tamamlandı","Havale/EFT","URN-104","Ergonomik Ofis Sandalyesi","Mobilya",3100,10260
+"SIP-10016","2026-08-08","Fatma Şahin","İstanbul","URN-111",4,1250,0,"İade","Bilinmiyor","URN-111","Bluetooth Hoparlör","Elektronik",650,5000
+"SIP-10113","2025-03-05","Zeynep Çelik","Bursa","URN-101",2,1450,15,"Tamamlandı","Cüzdan","URN-101","Kablosuz Kulaklık","Elektronik",850,2465
+"SIP-10217","2025-12-03","Burak Arslan","Bursa","URN-102",6,1890,0,"Tamamlandı","Bilinmiyor","URN-102","Mekanik Klavye","Elektronik",1100,11340
+"SIP-10118","2025-10-15","Ahmet Yılmaz","Ankara","URN-104",6,5400,10,"Tamamlandı","Havale/EFT","URN-104","Ergonomik Ofis Sandalyesi","Mobilya",3100,29160
+"SIP-10214","2026-05-11","Elif Aydın","İstanbul","URN-110",6,590,0,"İade","Bilinmiyor","URN-110","Laptop Standı","Aksesuar",280,3540
+"SIP-10071","2026-08-24","Can Öztürk","Bursa","URN-101",3,1450,15,"Tamamlandı","Cüzdan","URN-101","Kablosuz Kulaklık","Elektronik",850,3697.5
+"SIP-10091","2025-03-20","Emre Koç","Bilinmiyor","URN-111",4,1250,15,"İptal","Cüzdan","URN-111","Bluetooth Hoparlör","Elektronik",650,4250
+"SIP-10145","2026-03-11","Selin Yıldız","Antalya","URN-106",4,640,5,"Tamamlandı","Havale/EFT","URN-106","Masa Lambası","Aydınlatma",320,2432
+"SIP-10075","2025-11-19","Zeynep Çelik","İstanbul","URN-110",2,590,5,"İptal","Bilinmiyor","URN-110","Laptop Standı","Aksesuar",280,1121
+"SIP-10171","2025-08-26","Oğuzhan Kurt","Bursa","URN-109",3,950,15,"Tamamlandı","Kredi Kartı","URN-109","Sırt Çantası","Aksesuar",450,2422.5
+"SIP-10221","2026-04-03","Selin Yıldız","Ankara","URN-109",4,950,0,"Bilinmiyor","Kredi Kartı","URN-109","Sırt Çantası","Aksesuar",450,3800
+"SIP-10099","2025-09-25","Oğuzhan Kurt","İstanbul","URN-105",5,3950,0,"İptal","Cüzdan","URN-105","Çalışma Masası","Mobilya",2200,19750
+"SIP-10003","2025-05-11","Mert Aksoy","İstanbul","URN-102",3,1890,15,"İptal","Kredi Kartı","URN-102","Mekanik Klavye","Elektronik",1100,4819.5
+"SIP-10062","2026-05-23","Zeynep Çelik","Antalya","URN-108",4,480,0,"Tamamlandı","Kredi Kartı","URN-108","Termos 500ml","Ev Aletleri",210,1920
+"SIP-10019","2026-01-13","Ece Özdemir","İzmir","URN-107",5,2490,5,"Tamamlandı","Kredi Kartı","URN-107","Filtre Kahve Makinesi","Ev Aletleri",1400,11827.5
+"SIP-10137","2025-11-20","Burak Arslan","İzmir","URN-111",6,1250,0,"Tamamlandı","Kapıda Ödeme","URN-111","Bluetooth Hoparlör","Elektronik",650,7500
+"SIP-10039","2026-09-24","Ece Özdemir","Ankara","URN-112",2,2850,20,"İade","Kredi Kartı","URN-112","Kitaplık","Mobilya",1600,4560
+"SIP-10117","2026-01-08","Mert Aksoy","İstanbul","URN-103",4,3200,0,"Beklemede","Kapıda Ödeme","URN-103","Akıllı Saat","Elektronik",1900,12800
+"SIP-10098","2025-02-20","Zeynep Çelik","Bilinmiyor","URN-101",6,1450,15,"Tamamlandı","Kredi Kartı","URN-101","Kablosuz Kulaklık","Elektronik",850,7395
+"SIP-10168","2025-08-13","Burak Arslan","İstanbul","URN-103",6,3200,10,"Tamamlandı","Havale/EFT","URN-103","Akıllı Saat","Elektronik",1900,17280
+"SIP-10209","2026-02-28","Elif Aydın","Ankara","URN-112",6,2850,20,"Tamamlandı","Bilinmiyor","URN-112","Kitaplık","Mobilya",1600,13680
+"SIP-10183","2026-10-23","Ayşe Demir","İstanbul","URN-111",5,1250,0,"Tamamlandı","Kredi Kartı","URN-111","Bluetooth Hoparlör","Elektronik",650,6250
+"SIP-10026","2026-07-21","Ahmet Yılmaz","İzmir","URN-103",6,3200,20,"Tamamlandı","Kredi Kartı","URN-103","Akıllı Saat","Elektronik",1900,15360
+"SIP-10014","2026-08-12","Elif Aydın","Ankara","URN-102",2,1890,0,"Beklemede","Bilinmiyor","URN-102","Mekanik Klavye","Elektronik",1100,3780
+"SIP-10178","2025-02-27","Oğuzhan Kurt","İstanbul","URN-111",1,1250,0,"İade","Bilinmiyor","URN-111","Bluetooth Hoparlör","Elektronik",650,1250
+"SIP-10146","2026-02-22","Selin Yıldız","Bilinmiyor","URN-101",6,1450,20,"Tamamlandı","Bilinmiyor","URN-101","Kablosuz Kulaklık","Elektronik",850,6960
+"SIP-10175","2026-02-15","Burak Arslan","İzmir","URN-106",2,640,0,"İptal","Cüzdan","URN-106","Masa Lambası","Aydınlatma",320,1280
+"SIP-10053","2025-07-08","Elif Aydın","İzmir","URN-108",6,480,20,"Tamamlandı","Havale/EFT","URN-108","Termos 500ml","Ev Aletleri",210,2304
+"SIP-10079","2025-11-21","Ece Özdemir","İstanbul","URN-110",3,590,5,"Tamamlandı","Bilinmiyor","URN-110","Laptop Standı","Aksesuar",280,1681.5
+"SIP-10121","2026-01-16","Emre Koç","İstanbul","URN-106",6,640,0,"İade","Bilinmiyor","URN-106","Masa Lambası","Aydınlatma",320,3840
+"SIP-10070","2026-06-16","Burak Arslan","İzmir","URN-108",6,480,20,"Tamamlandı","Havale/EFT","URN-108","Termos 500ml","Ev Aletleri",210,2304
+"SIP-10136","2026-11-06","Ayşe Demir","İstanbul","URN-102",5,1890,0,"İade","Kapıda Ödeme","URN-102","Mekanik Klavye","Elektronik",1100,9450
+"SIP-10132","2025-04-17","Can Öztürk","Ankara","URN-108",3,480,5,"İade","Kredi Kartı","URN-108","Termos 500ml","Ev Aletleri",210,1368
+"SIP-10156","2025-10-19","Selin Yıldız","Bursa","URN-111",2,1250,5,"Bilinmiyor","Kredi Kartı","URN-111","Bluetooth Hoparlör","Elektronik",650,2375
+"SIP-10043","2026-07-01","Zeynep Çelik","Bursa","URN-103",4,3200,0,"İade","Kapıda Ödeme","URN-103","Akıllı Saat","Elektronik",1900,12800
+"SIP-10024","2026-12-18","Zeynep Çelik","İstanbul","URN-111",6,1250,10,"Tamamlandı","Kredi Kartı","URN-111","Bluetooth Hoparlör","Elektronik",650,6750
+"SIP-10092","2025-02-14","Burak Arslan","Bursa","URN-108",4,480,10,"İptal","Havale/EFT","URN-108","Termos 500ml","Ev Aletleri",210,1728
+"SIP-10088","2025-05-18","Ahmet Yılmaz","İstanbul","URN-101",5,1450,0,"Tamamlandı","Kredi Kartı","URN-101","Kablosuz Kulaklık","Elektronik",850,7250
+"SIP-10101","2026-04-23","Büşra Kılıç","İstanbul","URN-107",3,2490,15,"Tamamlandı","Kredi Kartı","URN-107","Filtre Kahve Makinesi","Ev Aletleri",1400,6349.5
+"SIP-10184","2025-10-07","Mehmet Kaya","İzmir","URN-103",4,3200,15,"Bilinmiyor","Bilinmiyor","URN-103","Akıllı Saat","Elektronik",1900,10880
+"SIP-10095","2025-09-19","Ahmet Yılmaz","Ankara","URN-102",1,1890,15,"İptal","Bilinmiyor","URN-102","Mekanik Klavye","Elektronik",1100,1606.5
+"SIP-10199","2025-08-11","Ahmet Yılmaz","İzmir","URN-108",4,480,5,"Tamamlandı","Bilinmiyor","URN-108","Termos 500ml","Ev Aletleri",210,1824
+"SIP-10046","2025-01-27","Can Öztürk","Bursa","URN-111",4,1250,5,"İade","Cüzdan","URN-111","Bluetooth Hoparlör","Elektronik",650,4750
+"SIP-10192","2026-08-11","Can Öztürk","İzmir","URN-106",4,640,10,"Tamamlandı","Bilinmiyor","URN-106","Masa Lambası","Aydınlatma",320,2304
+"SIP-10109","2025-10-22","Mehmet Kaya","İzmir","URN-102",3,1890,20,"Tamamlandı","Havale/EFT","URN-102","Mekanik Klavye","Elektronik",1100,4536
+"SIP-10106","2026-02-17","Ece Özdemir","İstanbul","URN-101",6,1450,20,"İade","Cüzdan","URN-101","Kablosuz Kulaklık","Elektronik",850,6960
+"SIP-10150","2026-04-07","Selin Yıldız","Ankara","URN-105",6,3950,15,"İptal","Bilinmiyor","URN-105","Çalışma Masası","Mobilya",2200,20145
+"SIP-10030","2026-06-15","Elif Aydın","İstanbul","URN-111",1,1250,20,"İade","Bilinmiyor","URN-111","Bluetooth Hoparlör","Elektronik",650,1000
+"SIP-10164","2026-07-02","Burak Arslan","İstanbul","URN-102",3,1890,15,"Tamamlandı","Kapıda Ödeme","URN-102","Mekanik Klavye","Elektronik",1100,4819.5
+"SIP-10123","2026-12-03","Selin Yıldız","Ankara","URN-101",3,1450,20,"İptal","Havale/EFT","URN-101","Kablosuz Kulaklık","Elektronik",850,3480
+"SIP-10219","2025-03-27","Zeynep Çelik","Antalya","URN-101",3,1450,5,"İptal","Cüzdan","URN-101","Kablosuz Kulaklık","Elektronik",850,4132.5
+"SIP-10147","2026-10-02","Zeynep Çelik","Bilinmiyor","URN-112",2,2850,0,"İade","Bilinmiyor","URN-112","Kitaplık","Mobilya",1600,5700
+"SIP-10084","2026-08-13","Oğuzhan Kurt","Antalya","URN-112",6,2850,15,"Tamamlandı","Kredi Kartı","URN-112","Kitaplık","Mobilya",1600,14535
+"SIP-10223","2026-10-27","Burak Arslan","Ankara","URN-108",1,480,0,"Tamamlandı","Kredi Kartı","URN-108","Termos 500ml","Ev Aletleri",210,480
+"SIP-10126","2026-02-04","Selin Yıldız","Bursa","URN-110",4,590,0,"Tamamlandı","Cüzdan","URN-110","Laptop Standı","Aksesuar",280,2360
+"SIP-10167","2025-07-22","Burak Arslan","İstanbul","URN-102",6,1890,0,"Beklemede","Kredi Kartı","URN-102","Mekanik Klavye","Elektronik",1100,11340
+"SIP-10206","2026-07-07","Ahmet Yılmaz","Bursa","URN-112",1,2850,5,"Tamamlandı","Kredi Kartı","URN-112","Kitaplık","Mobilya",1600,2707.5
+"SIP-10187","2025-04-10","Emre Koç","İstanbul","URN-107",6,2490,5,"Tamamlandı","Havale/EFT","URN-107","Filtre Kahve Makinesi","Ev Aletleri",1400,14193
+"SIP-10001","2025-02-21","Elif Aydın","Ankara","URN-103",5,3200,0,"Tamamlandı","Kredi Kartı","URN-103","Akıllı Saat","Elektronik",1900,16000
+"SIP-10197","2025-07-26","Fatma Şahin","Ankara","URN-104",5,5400,0,"Tamamlandı","Kapıda Ödeme","URN-104","Ergonomik Ofis Sandalyesi","Mobilya",3100,27000
+"SIP-10078","2025-11-19","Ahmet Yılmaz","İzmir","URN-104",6,5400,10,"İade","Kredi Kartı","URN-104","Ergonomik Ofis Sandalyesi","Mobilya",3100,29160
+"SIP-10013","2025-09-16","Zeynep Çelik","Bilinmiyor","URN-107",6,2490,15,"İade","Bilinmiyor","URN-107","Filtre Kahve Makinesi","Ev Aletleri",1400,12699
+"SIP-10162","2025-03-18","Zeynep Çelik","Bursa","URN-102",4,1890,0,"İptal","Kredi Kartı","URN-102","Mekanik Klavye","Elektronik",1100,7560
+"SIP-10124","2025-11-02","Deniz Polat","İstanbul","URN-111",3,1250,15,"İptal","Havale/EFT","URN-111","Bluetooth Hoparlör","Elektronik",650,3187.5
+"SIP-10042","2025-08-13","Selin Yıldız","İzmir","URN-107",5,2490,10,"İptal","Kapıda Ödeme","URN-107","Filtre Kahve Makinesi","Ev Aletleri",1400,11205
+"SIP-10114","2026-05-08","Deniz Polat","Antalya","URN-108",4,480,5,"Tamamlandı","Bilinmiyor","URN-108","Termos 500ml","Ev Aletleri",210,1824
+"SIP-10096","2025-10-27","Emre Koç","İstanbul","URN-103",3,3200,0,"Tamamlandı","Cüzdan","URN-103","Akıllı Saat","Elektronik",1900,9600
+"SIP-10012","2025-05-12","Elif Aydın","Antalya","URN-102",1,1890,5,"Tamamlandı","Bilinmiyor","URN-102","Mekanik Klavye","Elektronik",1100,1795.5
+"SIP-10115","2026-03-20","Ahmet Yılmaz","İzmir","URN-109",5,950,10,"Tamamlandı","Kapıda Ödeme","URN-109","Sırt Çantası","Aksesuar",450,4275
+"SIP-10173","2026-04-18","Mert Aksoy","İzmir","URN-101",6,1450,15,"Tamamlandı","Bilinmiyor","URN-101","Kablosuz Kulaklık","Elektronik",850,7395
+"SIP-10002","2025-09-08","Burak Arslan","Bilinmiyor","URN-112",5,2850,5,"Beklemede","Kapıda Ödeme","URN-112","Kitaplık","Mobilya",1600,13537.5
+"SIP-10182","2025-12-01","Ahmet Yılmaz","Bursa","URN-111",1,1250,5,"Tamamlandı","Bilinmiyor","URN-111","Bluetooth Hoparlör","Elektronik",650,1187.5
+"SIP-10097","2025-07-22","Ahmet Yılmaz","İstanbul","URN-112",4,2850,15,"Bilinmiyor","Cüzdan","URN-112","Kitaplık","Mobilya",1600,9690
+"SIP-10227","2026-06-16","Deniz Polat","İstanbul","URN-112",1,2850,0,"Bilinmiyor","Kapıda Ödeme","URN-112","Kitaplık","Mobilya",1600,2850
+"SIP-10006","2025-12-18","Ece Özdemir","İzmir","URN-105",5,3950,5,"Tamamlandı","Bilinmiyor","URN-105","Çalışma Masası","Mobilya",2200,18762.5
+"SIP-10188","2026-06-15","Can Öztürk","İstanbul","URN-103",5,3200,0,"Tamamlandı","Cüzdan","URN-103","Akıllı Saat","Elektronik",1900,16000
+"SIP-10155","2025-01-28","Zeynep Çelik","İstanbul","URN-107",6,2490,0,"Tamamlandı","Havale/EFT","URN-107","Filtre Kahve Makinesi","Ev Aletleri",1400,14940
+"SIP-10023","2025-02-19","Burak Arslan","Antalya","URN-105",1,3950,10,"İptal","Bilinmiyor","URN-105","Çalışma Masası","Mobilya",2200,3555
+"SIP-10100","2025-01-02","Burak Arslan","İstanbul","URN-105",4,3950,0,"İptal","Cüzdan","URN-105","Çalışma Masası","Mobilya",2200,15800
+"SIP-10022","2026-04-09","Emre Koç","İzmir","URN-103",3,3200,0,"İptal","Cüzdan","URN-103","Akıllı Saat","Elektronik",1900,9600
+"SIP-10161","2025-11-26","Mehmet Kaya","Antalya","URN-108",5,480,20,"Tamamlandı","Cüzdan","URN-108","Termos 500ml","Ev Aletleri",210,1920
+"SIP-10074","2025-12-21","Zeynep Çelik","İzmir","URN-101",3,1450,5,"İptal","Kapıda Ödeme","URN-101","Kablosuz Kulaklık","Elektronik",850,4132.5
+"SIP-10018","2025-09-28","Burak Arslan","İstanbul","URN-102",2,1890,15,"Tamamlandı","Kredi Kartı","URN-102","Mekanik Klavye","Elektronik",1100,3213
+"SIP-10218","2025-07-04","Mehmet Kaya","Ankara","URN-107",1,2490,5,"İptal","Bilinmiyor","URN-107","Filtre Kahve Makinesi","Ev Aletleri",1400,2365.5
+"SIP-10063","2025-10-22","Elif Aydın","İstanbul","URN-103",3,3200,15,"Tamamlandı","Kapıda Ödeme","URN-103","Akıllı Saat","Elektronik",1900,8160
+"SIP-10028","2025-04-22","Burak Arslan","Bursa","URN-110",2,590,5,"İptal","Kredi Kartı","URN-110","Laptop Standı","Aksesuar",280,1121
+"SIP-10048","2025-11-23","Selin Yıldız","Bilinmiyor","URN-102",1,1890,10,"Tamamlandı","Cüzdan","URN-102","Mekanik Klavye","Elektronik",1100,1701
+"SIP-10080","2026-06-18","Emre Koç","Bursa","URN-105",1,3950,0,"Bilinmiyor","Kredi Kartı","URN-105","Çalışma Masası","Mobilya",2200,3950
+"SIP-10201","2026-03-06","Ahmet Yılmaz","Bilinmiyor","URN-104",1,5400,0,"Bilinmiyor","Bilinmiyor","URN-104","Ergonomik Ofis Sandalyesi","Mobilya",3100,5400
+"SIP-10056","2026-03-23","Ahmet Yılmaz","Antalya","URN-105",2,3950,20,"Tamamlandı","Bilinmiyor","URN-105","Çalışma Masası","Mobilya",2200,6320
+"SIP-10141","2025-04-15","Deniz Polat","İstanbul","URN-101",6,1450,5,"Tamamlandı","Kapıda Ödeme","URN-101","Kablosuz Kulaklık","Elektronik",850,8265
+"SIP-10193","2026-11-23","Elif Aydın","İzmir","URN-107",3,2490,20,"İptal","Kredi Kartı","URN-107","Filtre Kahve Makinesi","Ev Aletleri",1400,5976
+"SIP-10131","2026-06-28","Burak Arslan","Antalya","URN-105",6,3950,5,"Bilinmiyor","Havale/EFT","URN-105","Çalışma Masası","Mobilya",2200,22515
+"SIP-10216","2026-02-09","Mehmet Kaya","İzmir","URN-111",4,1250,5,"İptal","Bilinmiyor","URN-111","Bluetooth Hoparlör","Elektronik",650,4750
+"SIP-10108","2025-11-17","Elif Aydın","Bursa","URN-108",3,480,20,"Bilinmiyor","Havale/EFT","URN-108","Termos 500ml","Ev Aletleri",210,1152
+"SIP-10231","2025-04-06","Mehmet Kaya","Bursa","URN-105",1,3950,0,"Tamamlandı","Havale/EFT","URN-105","Çalışma Masası","Mobilya",2200,3950
+"SIP-10060","2026-05-08","Mehmet Kaya","Ankara","URN-105",6,3950,0,"Tamamlandı","Cüzdan","URN-105","Çalışma Masası","Mobilya",2200,23700
+"SIP-10222","2025-07-16","Ahmet Yılmaz","Bilinmiyor","URN-110",1,590,5,"İptal","Bilinmiyor","URN-110","Laptop Standı","Aksesuar",280,560.5
+"SIP-10177","2026-08-27","Zeynep Çelik","İzmir","URN-103",2,3200,0,"İptal","Kredi Kartı","URN-103","Akıllı Saat","Elektronik",1900,6400
+"SIP-10152","2026-02-23","Emre Koç","Bursa","URN-104",5,5400,0,"İade","Bilinmiyor","URN-104","Ergonomik Ofis Sandalyesi","Mobilya",3100,27000
+"SIP-10202","2025-02-26","Zeynep Çelik","İzmir","URN-106",6,640,10,"İade","Kapıda Ödeme","URN-106","Masa Lambası","Aydınlatma",320,3456
+"SIP-10198","2025-11-15","Ahmet Yılmaz","Bursa","URN-102",1,1890,5,"Tamamlandı","Havale/EFT","URN-102","Mekanik Klavye","Elektronik",1100,1795.5
+"SIP-10069","2026-07-25","Emre Koç","İstanbul","URN-105",5,3950,5,"İptal","Cüzdan","URN-105","Çalışma Masası","Mobilya",2200,18762.5
+"SIP-10211","2026-03-04","Emre Koç","Bilinmiyor","URN-103",2,3200,15,"İptal","Kredi Kartı","URN-103","Akıllı Saat","Elektronik",1900,5440
+"SIP-10233","2025-01-14","Deniz Polat","Bilinmiyor","URN-112",1,2850,15,"Tamamlandı","Kredi Kartı","URN-112","Kitaplık","Mobilya",1600,2422.5
+"SIP-10169","2025-11-05","Selin Yıldız","Ankara","URN-101",6,1450,15,"İptal","Kapıda Ödeme","URN-101","Kablosuz Kulaklık","Elektronik",850,7395
+"SIP-10186","2026-01-11","Ahmet Yılmaz","Ankara","URN-106",2,640,0,"Bilinmiyor","Cüzdan","URN-106","Masa Lambası","Aydınlatma",320,1280
+"SIP-10036","2026-10-21","Elif Aydın","İzmir","URN-104",1,5400,0,"İptal","Kapıda Ödeme","URN-104","Ergonomik Ofis Sandalyesi","Mobilya",3100,5400

@@ -1,0 +1,251 @@
+Siparis_ID,Siparis_Tarihi,Musteri_Adi,Sehir,Urun_Kodu,Adet,Birim_Fiyat,Indirim_Orani,Durum,Odeme_Yontemi
+SIP-10172,2025-12-18,Emre Koç, İzmir,URN-111,,1250 TL,20,Beklemede,
+SIP-10228,2025-09-09,Elif  Aydın,,URN-102,1.0,1890.0,10,Tamamlandı,Havale/EFT
+SIP-10230,2026-09-02,Mert Aksoy,ANKARA ,URN-107,1.0,2490.0,,iade,Kredi Kartı
+SIP-10041,2026-07-03,burak arslan,bursa,urn-107,4.0,2490.0,0,,Cüzdan
+SIP-10128,2026-04-03,Büşra Kılıç,ANTALYA,URN-101,3.0,1450.0,20,Tamamlandı,Cüzdan
+SIP-10154,06.07.2026,Burak Arslan,İzmir,URN-106,-1.0,640.0,,Beklemede,
+SIP-10119,04.01.2025,Ece Özdemir,ISTANBUL,URN-102,5.0,,5,Beklemede,kredi kartı
+SIP-10144,2025-07-17,Ayşe Demir,İst.,URN-112,4.0,"2.850,00 TL",5,tamamlandı ,Cüzdan
+SIP-10082,2026-11-27,Elif Aydın,BURSA,URN-101,3.0,1450.0,,Tamamlandı,
+SIP-10129,2026-07-12,Elif Aydın,  İstanbul  ,URN-101,4.0,1450.0,,,Havale/EFT
+SIP-10045,03/08/2025,Ayşe Demir,İZMİR,URN-104,6.0,,,Tamamlandı,kredi kartı
+SIP-10052,2025-04-17,Oğuzhan Kurt,BURSA,URN-109,6.0,950.0,0,Tamamlandı,Havale/EFT
+SIP-10185,05/12/2025,Deniz Polat,istanbul,URN-102,3.0,1890.0,20,İptal,
+SIP-10073,18.07.2026,burak arslan,istanbul,urn-110,3.0,590.0,15,Tamamlandı,
+SIP-10033,03/11/2026,Mert Aksoy,  İstanbul  ,URN-112,6.0,2850.0,10,İPTAL ,kredi kartı
+SIP-10077,15.05.2025,  ahmet yılmaz ,  İstanbul  ,URN-104,3.0,5400.0,%20,TAMAMLANDI,Kredi Kartı
+SIP-10142,05.05.2026,Deniz Polat,istanbul,urn-107,3.0,2490.0,,İPTAL ,Kapıda Ödeme
+SIP-10107,13.08.2025,Elif  Aydın,,URN-104,2.0,5400.0,10,Beklemede,Kredi Kartı
+SIP-10157,2026-03-11,Zeynep Çelik,İstanbul,URN-112,6.0,2850.0,,iade,Kapıda Ödeme
+SIP-10210,07/04/2025,Deniz Polat,antalya,URN-105,6.0,3950.0,20,iade,
+SIP-10203,2025-07-20,Deniz Polat,bursa,URN-110,3.0,590.0,5,tamamlandı ,Kredi Kartı
+SIP-10204,2025-05-08,Deniz Polat,İst.,URN-109,5.0,950.0,,iade,Cüzdan
+SIP-10083,27.08.2026,Fatma Şahin,İst.,URN-101,4.0,"1.450,00 TL",,İPTAL ,kredi kartı
+SIP-10138,2026-08-14,Mert Aksoy,,URN-103,6.0,3200.0,%20,Tamamlandı,
+SIP-10151,2026-05-24,Elif  Aydın,antalya,URN-107,3.0,2490.0,10,Tamamlandı,Havale/EFT
+SIP-10011,17/02/2026,Burak Arslan,İst.,URN-106,5.0,640.0,15,Tamamlandı,Kredi Kartı
+SIP-10051,2026-07-22,  ahmet yılmaz ,izmir,URN-103,3.0,3200.0,10,İPTAL ,Kredi Kartı
+SIP-10057,2026-07-03,Elif  Aydın,,urn-111,5.0,1250.0,,Tamamlandı,Kredi Kartı
+SIP-10181,2025-08-13,Selin Yıldız,ISTANBUL,URN-111,1.0,1250 TL,%20,Tamamlandı,
+SIP-10027,03/12/2025,Ayşe Demir,İZMİR,URN-110,1.0,590.0,0,tamamlandı ,kredi kartı
+SIP-10120,10/07/2025,Deniz Polat,ANKARA ,URN-110,1.0,590.0,%5,İptal,
+SIP-10081,28/11/2026,Deniz Polat,ISTANBUL,urn-107,4.0,2490.0,10,İade,Kapıda Ödeme
+SIP-10158,2026-07-27,Büşra Kılıç,  İstanbul  ,URN-103,2.0,,%20,,Havale/EFT
+SIP-10007,2026-06-02,Mehmet Kaya,ankara,URN-110,6.0,590.0,15,Tamamlandı,Havale/EFT
+SIP-10103,2026-12-10,Mert Aksoy,Ankara,URN-102,5.0,1890.0,10,Beklemede,
+SIP-10050,20.09.2026,Oğuzhan Kurt,ANTALYA,URN-105,1.0,3950.0,15,İade,Cüzdan
+SIP-10149,17.04.2026,ZEYNEP ÇELİK, İzmir,URN-106,5.0,640.0,%15,İade,Kapıda Ödeme
+SIP-10044,2025-08-05,Emre Koç, İzmir,URN-106,4.0,640.0,15,TAMAMLANDI,
+SIP-10134,2025-09-27,Oğuzhan Kurt,Antalya,URN-101,3.0,-1450.0,%10,tamamlandı ,Cüzdan
+SIP-10094,2026-09-19,Oğuzhan Kurt,İZMİR,URN-111,6.0,1250 TL,%15,tamamlandı ,Kredi Kartı
+SIP-10104,2025-03-21,Can Öztürk,Ank.,URN-104,6.0,5400 TL,15,iptal,
+SIP-10215,2025-08-27,Zeynep Çelik,bursa,urn-108,2.0,480.0,10,Tamamlandı,
+SIP-10174,20.12.2025,Elif Aydın,antalya,URN-106,5.0,640.0,%15,İPTAL ,Kapıda Ödeme
+SIP-10116,2026-03-17,Elif Aydın,bursa,URN-106,4.0,640.0,,Tamamlandı,Havale/EFT
+SIP-10038,17/08/2025,Elif Aydın,  İstanbul  , URN-108 ,5.0,480.0,15,İade,
+SIP-10189,03.10.2026,Ahmet Yılmaz,İzmir,URN-107,0.0,2490.0,20,İPTAL ,kredi kartı
+SIP-10086,2026-02-07,Burak Arslan,,URN-111,,1250.0,,Tamamlandı,
+SIP-10055,2026-09-25,Burak Arslan,İzmir,URN-104,6.0,5400.0,%5,İPTAL ,Havale/EFT
+SIP-10191,08/12/2026,Burak Arslan,bursa, URN-102 ,,1890.0,15,,
+SIP-10140,28/03/2026,Mert Aksoy,ankara,URN-103,4.0,3200.0,0,İptal,Cüzdan
+SIP-10047,2025-12-24,Selin Yıldız,  İstanbul  ,urn-110,6.0,590.0,%10,Tamamlandı,Cüzdan
+SIP-10010,2026-11-04,Fatma Şahin,İzmir,URN-999,,2490.0,20,,kredi kartı
+SIP-10064,2026-07-12,Fatma Şahin,Ankara,URN-106,6.0,640.0,20,Tamamlandı,Kapıda Ödeme
+SIP-10207,2026-04-09,Ece Özdemir,ANTALYA,URN-112,5.0,"2.850,00 TL",,,Cüzdan
+SIP-10025,2025-09-24,Selin Yıldız,,URN-104,6.0,5400.0,10,Tamamlandı,Kredi Kartı
+SIP-10160,21/05/2026,Elif Aydın,ANKARA ,URN-103,5.0,3200.0,15,,Cüzdan
+SIP-10135,2026-02-10,burak arslan,Ank.,URN-103,1.0,3200.0,,İade,kredi kartı
+SIP-10229,2025-02-25,ZEYNEP ÇELİK,İstanbul,URN-101,,,%10,Tamamlandı,
+SIP-10067,2025-04-26,burak arslan,İstanbul,URN-109,1.0,950.0,,Tamamlandı,Kapıda Ödeme
+SIP-10220,2025-08-22,Fatma Şahin,İst.,URN-102,4.0,1890.0,,TAMAMLANDI,
+SIP-10037,21.10.2025,  ahmet yılmaz , İzmir,URN-999,1.0,5400.0,,,
+SIP-10195,09.11.2025,Büşra Kılıç,ISTANBUL,URN-108,4.0,480.0,15,İPTAL ,Kredi Kartı
+SIP-10139,2025-09-12,Elif Aydın,bursa,URN-102,1.0,1890 TL,20,İptal,kredi kartı
+SIP-10087,19/04/2025,Burak Arslan,ANTALYA,URN-104,2.0,5400.0,10,Tamamlandı,kredi kartı
+SIP-10148,04.04.2025,Mert Aksoy,Bursa,URN-103,5.0,3200.0,0,Beklemede,kredi kartı
+SIP-10110,2025-10-03,Selin Yıldız,,URN-112,6.0,2850.0,%20,iade,
+SIP-10049,21.06.2025,  ahmet yılmaz ,  İstanbul  ,URN-107,4.0,2490.0,20,iade,Havale/EFT
+SIP-10017,2026-01-04,Fatma Şahin,ANKARA ,URN-104,4.0,5400.0,0,iptal,
+SIP-10128,2026-04-03,Büşra Kılıç,ANTALYA,URN-101,3.0,1450.0,20,Tamamlandı,Cüzdan
+SIP-10093,2026-05-22,  ahmet yılmaz ,ISTANBUL,URN-102,999.0,1890 TL,5,İPTAL ,Kredi Kartı
+SIP-10200,2025-11-11,Elif Aydın,Antalya,URN-103,4.0,3200.0,,İptal,
+SIP-10015,2025-04-02,Mert Aksoy,ISTANBUL,URN-109,2.0,950.0,20,İade,Kapıda Ödeme
+SIP-10112,2026-02-05,ZEYNEP ÇELİK,antalya,URN-112,,2850.0,5,İade,Kapıda Ödeme
+SIP-10125,2026-08-06,ZEYNEP ÇELİK,Ank.,URN-102,0.0,1890.0,,TAMAMLANDI,Havale/EFT
+SIP-10054,2025-04-09,Mert Aksoy,  İstanbul  ,URN-112,2.0,2850.0,10,Beklemede,Cüzdan
+SIP-10176,2026-12-19,Can Öztürk,ankara,URN-106,2.0,640.0,10,TAMAMLANDI,
+SIP-10111,11.03.2025,ZEYNEP ÇELİK,İZMİR,URN-101,2.0,1450.0,5,Tamamlandı,kredi kartı
+SIP-10085,23.06.2025,Ece Özdemir,ANKARA , URN-106 ,5.0,640.0,0,İptal,Havale/EFT
+SIP-10225,07.03.2026,Elif  Aydın,,URN-111,0.0,1250.0,5,Tamamlandı,kredi kartı
+SIP-10166,01.01.2026,burak arslan,Bursa,URN-109,4.0,950.0,%5,Tamamlandı,
+SIP-10005,04.07.2026,Deniz Polat,Ankara,URN-106,6.0,640.0,20,iade,kredi kartı
+SIP-10133,03.05.2026,ZEYNEP ÇELİK,Bursa,URN-107,-3.0,2490.0,20,tamamlandı ,kredi kartı
+SIP-10009,04.03.2025,Mehmet Kaya, İzmir,URN-107,3.0,2490.0,0,iade,
+SIP-10127,2025-05-14,Büşra Kılıç,İZMİR,URN-109,1.0,"950,00 TL",15,Tamamlandı,kredi kartı
+SIP-10208,27.06.2025,burak arslan,ankara, URN-107 ,2.0,2490.0,15,TAMAMLANDI,Havale/EFT
+SIP-10102,2026-01-13,Ece Özdemir,İZMİR,URN-102,999.0,1890.0,0,İptal,
+SIP-10229,2025-02-25,ZEYNEP ÇELİK,İstanbul,URN-101,,,%10,Tamamlandı,
+SIP-10235,15/12/2025,Fatma Şahin,Antalya,URN-103,5.0,3200.0,5,Tamamlandı,Havale/EFT
+SIP-10122,2025-06-25,Deniz Polat,antalya,URN-106,6.0,640.0,5,,kredi kartı
+SIP-10165,2026-07-15,burak arslan,İst.,URN-111,5.0,1250.0,,Tamamlandı,
+SIP-10066,12.10.2026,Ayşe Demir,ankara,URN-105,4.0,3950.0,0,iade,Cüzdan
+SIP-10031,2025-06-18,Emre Koç,Ankara,URN-110,1.0,590.0,%15,İptal,Cüzdan
+SIP-10205,23/11/2025,Zeynep Çelik,BURSA,URN-999,4.0,3950.0,0,iptal,kredi kartı
+SIP-10213,2025-10-11,Ece Özdemir,,URN-111,5.0,1250.0,5,iptal,Havale/EFT
+SIP-10058,18/07/2025,Büşra Kılıç,bursa,URN-108,4.0,480.0,20,Beklemede,Kredi Kartı
+SIP-10008,05/04/2026,Oğuzhan Kurt,ANTALYA,URN-107,2.0,2490.0,,Tamamlandı,
+SIP-10090,28.11.2026,Ahmet Yılmaz,istanbul,URN-108,1.0,480.0,0,Tamamlandı,Havale/EFT
+SIP-10159,2025-05-11,Deniz Polat,ANKARA ,URN-101,2.0,1450.0,10,Beklemede,Kredi Kartı
+SIP-10224,02/07/2026,Oğuzhan Kurt,Bursa,URN-112,5.0,2850.0,%15,Tamamlandı,Cüzdan
+SIP-10143,25/09/2026,Fatma Şahin,İst.,URN-102,3.0,1890.0,%10,Tamamlandı,Cüzdan
+SIP-10072,15.01.2025,Can Öztürk,ISTANBUL,URN-108,5.0,480.0,10,iade,
+SIP-10232,19.05.2025,Deniz Polat,ANTALYA,URN-108,6.0,480.0,5,Tamamlandı,Kredi Kartı
+SIP-10212,19.11.2026,Büşra Kılıç,bursa,URN-102,1.0,1890.0,10,iptal,Kapıda Ödeme
+SIP-10163,17/07/2026,Ayşe Demir,antalya,URN-108,1.0,480.0,5,İade,Kredi Kartı
+SIP-10068,23.05.2026,  ahmet yılmaz ,BURSA,URN-104,2.0,5400.0,5,Tamamlandı,Havale/EFT
+SIP-10196,2025-06-26,Elif Aydın,İZMİR,URN-103,,3200.0,15,,Havale/EFT
+SIP-10016,2026-08-08,Fatma Şahin,  İstanbul  ,URN-111,4.0,1250.0,,iade,
+SIP-10113,05/03/2025,Zeynep Çelik,bursa,URN-101,2.0,1450.0,15,Tamamlandı,Cüzdan
+SIP-10217,2025-12-03,Burak Arslan,BURSA, URN-102 ,6.0,1890.0,,tamamlandı ,
+SIP-10118,2025-10-15,Ahmet Yılmaz,Ank.,URN-104,6.0,5400.0,10,Tamamlandı,Havale/EFT
+SIP-10214,11/05/2026,Elif  Aydın,İst.,URN-110,6.0,590.0,,iade,
+SIP-10034,2026-07-07,Elif  Aydın,İzmir,URN-107,,2490.0,20,İade,
+SIP-10071,24.08.2026,Can Öztürk,BURSA, URN-101 ,3.0,1450.0,15,Tamamlandı,Cüzdan
+SIP-10091,2025-03-20,Emre Koç,,URN-111,4.0,1250.0,15,İPTAL ,Cüzdan
+SIP-10145,11/03/2026,Selin Yıldız,ANTALYA,URN-106,4.0,640.0,%5,tamamlandı ,Havale/EFT
+SIP-10075,2025-11-19,Zeynep Çelik,ISTANBUL,URN-110,2.0,590.0,5,iptal,
+SIP-10171,26/08/2025,Oğuzhan Kurt,Bursa,URN-109,3.0,950.0,15,tamamlandı ,Kredi Kartı
+SIP-10226,03.07.2025,Ayşe Demir,İzmir,URN-111,1.0,,,Tamamlandı,kredi kartı
+SIP-10221,2026-04-03,Selin Yıldız,ankara,URN-109,4.0,950.0,,,kredi kartı
+SIP-10004,13/02/2026,Deniz Polat,ANTALYA,URN-104,,5400.0,%5,Tamamlandı,
+SIP-10099,2025-09-25,Oğuzhan Kurt,  İstanbul  ,URN-105,5.0,3950.0,,İptal,Cüzdan
+SIP-10234,17.04.2026,Ayşe Demir,İst.,URN-112,,2850.0,15,Beklemede,Havale/EFT
+SIP-10003,2025-05-11,Mert Aksoy,  İstanbul  ,URN-102,3.0,1890.0,15,İPTAL ,Kredi Kartı
+SIP-10062,2026-05-23,ZEYNEP ÇELİK,antalya,URN-108,4.0,480.0,0,Tamamlandı,kredi kartı
+SIP-10153,2025-04-19,ZEYNEP ÇELİK,ANKARA ,URN-111,999.0,1250.0,5,Tamamlandı,Cüzdan
+SIP-10190,2025-07-22,Emre Koç,İzmir,URN-105,-3.0,3950.0,%5,tamamlandı ,Havale/EFT
+SIP-10019,2026-01-13,Ece Özdemir,İzmir,URN-107,5.0,2490.0,5,TAMAMLANDI,kredi kartı
+SIP-10137,20.11.2025,burak arslan,İzmir,URN-111,6.0,1250.0,0,Tamamlandı,Kapıda Ödeme
+SIP-10039,24/09/2026,Ece Özdemir,Ankara,URN-112,2.0,2850.0,%20,iade,kredi kartı
+SIP-10117,2026-01-08,Mert Aksoy,İst.,urn-103,4.0,3200.0,,Beklemede,Kapıda Ödeme
+SIP-10098,2025-02-20,Zeynep Çelik,,URN-101,6.0,1450.0,15,TAMAMLANDI,kredi kartı
+SIP-10168,13/08/2025,Burak Arslan,istanbul,URN-103,6.0,3200.0,10,Tamamlandı,Havale/EFT
+SIP-10209,2026-02-28,Elif Aydın,ankara,URN-112,6.0,2850.0,20,Tamamlandı,
+SIP-10183,2026-10-23,Ayşe Demir,ISTANBUL,URN-111,5.0,1250.0,,tamamlandı ,Kredi Kartı
+SIP-10026,2026-07-21,Ahmet Yılmaz,izmir,URN-103,6.0,3200.0,20,Tamamlandı,Kredi Kartı
+SIP-10014,2026-08-12,Elif Aydın,ANKARA ,URN-102,2.0,1890.0,,Beklemede,
+SIP-10178,2025-02-27,Oğuzhan Kurt,İst.,URN-111,1.0,1250.0,0,İade,
+SIP-10059,2025-04-25,Mehmet Kaya,Ankara,URN-104,-1.0,5400.0,15,TAMAMLANDI,Kredi Kartı
+SIP-10226,03.07.2025,Ayşe Demir,İzmir,URN-111,1.0,,,Tamamlandı,kredi kartı
+SIP-10146,22/02/2026,Selin Yıldız,,URN-101,6.0,1450.0,20,Tamamlandı,
+SIP-10065,2026-06-03,Fatma Şahin, İzmir,URN-109,,950.0,0,Tamamlandı,Cüzdan
+SIP-10175,2026-02-15,Burak Arslan,İZMİR,URN-106,2.0,640.0,,İPTAL ,Cüzdan
+SIP-10053,2025-07-08,Elif  Aydın,İZMİR,URN-108,6.0,480.0,%20,TAMAMLANDI,Havale/EFT
+SIP-10224,02/07/2026,Oğuzhan Kurt,Bursa,URN-112,5.0,2850.0,%15,Tamamlandı,Cüzdan
+SIP-10035,11.08.2026,Burak Arslan,Antalya,URN-108,6.0,-480.0,,İPTAL ,
+SIP-10079,2025-11-21,Ece Özdemir,istanbul,URN-110,3.0,590.0,5,Tamamlandı,
+SIP-10121,2026-01-16,Emre Koç,İstanbul,URN-106,6.0,640.0,,İade,
+SIP-10208,27.06.2025,burak arslan,ankara, URN-107 ,2.0,2490.0,15,TAMAMLANDI,Havale/EFT
+SIP-10070,16/06/2026,burak arslan, İzmir,URN-108,6.0,480.0,%20,Tamamlandı,Havale/EFT
+SIP-10029,06.12.2026,Elif Aydın,Ank.,URN-103,999.0,3200.0,5,Tamamlandı,
+SIP-10136,06/11/2026,Ayşe Demir,İstanbul,urn-102,5.0,1890.0,,İade,Kapıda Ödeme
+SIP-10132,2025-04-17,Can Öztürk,ANKARA ,urn-108,3.0,480.0,5,İade,Kredi Kartı
+SIP-10156,2025-10-19,Selin Yıldız,bursa,URN-111,2.0,1250.0,5,,Kredi Kartı
+SIP-10043,01.07.2026,Zeynep Çelik,bursa,URN-103,4.0,3200.0,0,iade,Kapıda Ödeme
+SIP-10024,18/12/2026,ZEYNEP ÇELİK,İstanbul,URN-111,6.0,"1.250,00 TL",10,Tamamlandı,Kredi Kartı
+SIP-10092,14/02/2025,Burak Arslan,Bursa,URN-108,4.0,480.0,10,İptal,Havale/EFT
+SIP-10180,2026-12-27,Fatma Şahin,  İstanbul  ,URN-999,5.0,950.0,%20,Tamamlandı,Havale/EFT
+SIP-10088,2025-05-18,Ahmet Yılmaz,İst.,URN-101,5.0,1450.0,,Tamamlandı,kredi kartı
+SIP-10070,16/06/2026,burak arslan, İzmir,URN-108,6.0,480.0,%20,Tamamlandı,Havale/EFT
+SIP-10101,2026-04-23,Büşra Kılıç,istanbul,urn-107,3.0,2490.0,15,TAMAMLANDI,Kredi Kartı
+SIP-10184,07.10.2025,Mehmet Kaya,İzmir,URN-103,4.0,3200.0,15,,
+SIP-10095,2025-09-19,  ahmet yılmaz ,ANKARA ,URN-102,1.0,1890.0,15,İPTAL ,
+SIP-10199,11/08/2025,  ahmet yılmaz ,İZMİR, URN-108 ,4.0,480.0,%5,Tamamlandı,
+SIP-10032,17/02/2026,Burak Arslan,Ank.,URN-101,,1450.0,5,tamamlandı ,Kapıda Ödeme
+SIP-10094,2026-09-19,Oğuzhan Kurt,İZMİR,URN-111,6.0,1250 TL,%15,tamamlandı ,Kredi Kartı
+SIP-10046,2025-01-27,Can Öztürk,BURSA, URN-111 ,4.0,1250.0,5,İade,Cüzdan
+SIP-10192,11.08.2026,Can Öztürk,İzmir,URN-106,4.0,640.0,10,TAMAMLANDI,
+SIP-10109,2025-10-22,Mehmet Kaya,izmir,URN-102,3.0,1890.0,20,Tamamlandı,Havale/EFT
+SIP-10106,17.02.2026,Ece Özdemir,istanbul,URN-101,6.0,1450.0,20,İade,Cüzdan
+SIP-10150,07/04/2026,Selin Yıldız,ANKARA ,URN-105,6.0,3950.0,%15,İPTAL ,
+SIP-10030,2026-06-15,Elif Aydın,İstanbul,URN-111,1.0,1250.0,%20,iade,
+SIP-10110,2025-10-03,Selin Yıldız,,URN-112,6.0,2850.0,%20,iade,
+SIP-10164,2026-07-02,burak arslan,istanbul,URN-102,3.0,1890.0,15,tamamlandı ,Kapıda Ödeme
+SIP-10123,2026-12-03,Selin Yıldız,ankara,URN-101,3.0,1450.0,20,iptal,Havale/EFT
+SIP-10219,2025-03-27,ZEYNEP ÇELİK,ANTALYA,URN-101,3.0,1450.0,5,İptal,Cüzdan
+SIP-10105,19/10/2026,Mert Aksoy,,URN-999,-3.0,640.0,20,Tamamlandı,Havale/EFT
+SIP-10061,2025-11-08,Can Öztürk,ISTANBUL,URN-999,6.0,1450.0,15,Tamamlandı,Kapıda Ödeme
+SIP-10147,2026-10-02,ZEYNEP ÇELİK,,URN-112,2.0,2850.0,,İade,
+SIP-10084,13/08/2026,Oğuzhan Kurt,ANTALYA,URN-112,6.0,2850 TL,15,TAMAMLANDI,Kredi Kartı
+SIP-10223,2026-10-27,burak arslan,Ankara,URN-108,1.0,480.0,,Tamamlandı,Kredi Kartı
+SIP-10126,2026-02-04,Selin Yıldız,bursa,URN-110,4.0,590.0,,tamamlandı ,Cüzdan
+SIP-10167,2025-07-22,Burak Arslan,ISTANBUL,URN-102,6.0,1890.0,,Beklemede,Kredi Kartı
+SIP-10206,07.07.2026,  ahmet yılmaz ,Bursa,URN-112,1.0,2850.0,5,TAMAMLANDI,Kredi Kartı
+SIP-10187,2025-04-10,Emre Koç,İst.,URN-107,6.0,2490.0,%5,Tamamlandı,Havale/EFT
+SIP-10010,2026-11-04,Fatma Şahin,İzmir,URN-999,,2490.0,20,,kredi kartı
+SIP-10001,2025-02-21,Elif Aydın,ANKARA ,URN-103,5.0,3200 TL,0,Tamamlandı,kredi kartı
+SIP-10197,2025-07-26,Fatma Şahin,Ank.,URN-104,5.0,5400.0,,tamamlandı ,Kapıda Ödeme
+SIP-10197,2025-07-26,Fatma Şahin,Ank.,URN-104,5.0,5400.0,,tamamlandı ,Kapıda Ödeme
+SIP-10089,2025-07-24,  ahmet yılmaz ,bursa,URN-106,999.0,640.0,0,Beklemede,
+SIP-10078,19/11/2025,  ahmet yılmaz ,İzmir,URN-104,6.0,5400.0,%10,iade,Kredi Kartı
+SIP-10013,2025-09-16,ZEYNEP ÇELİK,,URN-107,6.0,2490.0,15,iade,
+SIP-10162,2025-03-18,ZEYNEP ÇELİK,bursa,URN-102,4.0,1890 TL,0,iptal,kredi kartı
+SIP-10124,2025-11-02,Deniz Polat,istanbul,URN-111,3.0,1250.0,15,İptal,Havale/EFT
+SIP-10042,2025-08-13,Selin Yıldız, İzmir,URN-107,5.0,2490.0,10,İptal,Kapıda Ödeme
+SIP-10114,2026-05-08,Deniz Polat,ANTALYA,URN-108,4.0,480.0,5,Tamamlandı,
+SIP-10096,27/10/2025,Emre Koç,İstanbul,URN-103,3.0,3200.0,,Tamamlandı,Cüzdan
+SIP-10012,2025-05-12,Elif Aydın,ANTALYA, URN-102 ,1.0,1890.0,5,Tamamlandı,
+SIP-10115,2026-03-20,  ahmet yılmaz ,İZMİR,URN-109,5.0,950.0,%10,TAMAMLANDI,Kapıda Ödeme
+SIP-10076,2026-08-09,Ece Özdemir,İzmir,URN-111,-3.0,1250.0,%20,Beklemede,Havale/EFT
+SIP-10173,2026-04-18,Mert Aksoy,İzmir,URN-101,6.0,"1.450,00 TL",15,Tamamlandı,
+SIP-10002,08/09/2025,Burak Arslan,,URN-112,5.0,2850.0,5,Beklemede,Kapıda Ödeme
+SIP-10182,2025-12-01,  ahmet yılmaz ,Bursa,URN-111,1.0,1250.0,5,Tamamlandı,
+SIP-10097,2025-07-22,Ahmet Yılmaz,ISTANBUL,URN-112,4.0,2850.0,%15,,Cüzdan
+SIP-10227,2026-06-16,Deniz Polat,İst.,URN-112,1.0,2850.0,,,Kapıda Ödeme
+SIP-10006,2025-12-18,Ece Özdemir, İzmir,URN-105,5.0,3950.0,%5,Tamamlandı,
+SIP-10188,2026-06-15,Can Öztürk,ISTANBUL,URN-103,5.0,3200.0,,tamamlandı ,Cüzdan
+SIP-10179,22.10.2026,Ahmet Yılmaz,İstanbul,URN-109,,950.0,%15,Tamamlandı,Cüzdan
+SIP-10155,28.01.2025,Zeynep Çelik,istanbul,URN-107,6.0,2490.0,0,Tamamlandı,Havale/EFT
+SIP-10023,19/02/2025,Burak Arslan,Antalya, URN-105 ,1.0,3950.0,%10,iptal,
+SIP-10020,2025-10-02,Ayşe Demir,istanbul,URN-110,5.0,-590.0,0,Tamamlandı,Kredi Kartı
+SIP-10100,2025-01-02,Burak Arslan,İst.,URN-105,4.0,3950.0,,İptal,Cüzdan
+SIP-10170,02/06/2026,Mert Aksoy,Bursa,URN-999,5.0,2490.0,10,Beklemede,kredi kartı
+SIP-10022,2026-04-09,Emre Koç, İzmir,URN-103,3.0,3200.0,0,iptal,Cüzdan
+SIP-10161,2025-11-26,Mehmet Kaya,Antalya,URN-108,5.0,"480,00 TL",20,Tamamlandı,Cüzdan
+SIP-10074,21.12.2025,Zeynep Çelik,İzmir,urn-101,3.0,1450.0,5,İPTAL ,Kapıda Ödeme
+SIP-10018,2025-09-28,burak arslan,İstanbul,URN-102,2.0,1890.0,15,Tamamlandı,kredi kartı
+SIP-10218,04.07.2025,Mehmet Kaya,ANKARA , URN-107 ,1.0,2490.0,5,İptal,
+SIP-10063,2025-10-22,Elif  Aydın,istanbul,URN-103,3.0,3200.0,15,Tamamlandı,Kapıda Ödeme
+SIP-10028,2025-04-22,burak arslan,Bursa,URN-110,2.0,590.0,5,İptal,Kredi Kartı
+SIP-10048,2025-11-23,Selin Yıldız,,URN-102,1.0,1890.0,10,Tamamlandı,Cüzdan
+SIP-10080,2026-06-18,Emre Koç,BURSA,URN-105,1.0,3950.0,,,kredi kartı
+SIP-10040,2025-08-09,Elif Aydın,Ank.,URN-106,2.0,-640.0,%10,Beklemede,kredi kartı
+SIP-10016,2026-08-08,Fatma Şahin,  İstanbul  ,URN-111,4.0,1250.0,,iade,
+SIP-10021,20.02.2025,Fatma Şahin,ANTALYA,URN-104,,5400 TL,20,İPTAL ,Havale/EFT
+SIP-10201,06.03.2026,Ahmet Yılmaz,,URN-104,1.0,5400.0,,,
+SIP-10056,2026-03-23,Ahmet Yılmaz,ANTALYA,URN-105,2.0,3950.0,%20,Tamamlandı,
+SIP-10141,15/04/2025,Deniz Polat,istanbul,URN-101,6.0,1450.0,%5,Tamamlandı,Kapıda Ödeme
+SIP-10193,23/11/2026,Elif Aydın,izmir,URN-107,3.0,"2.490,00 TL",20,İPTAL ,kredi kartı
+SIP-10131,2026-06-28,burak arslan,antalya,URN-105,6.0,3950.0,5,,Havale/EFT
+SIP-10216,2026-02-09,Mehmet Kaya,İZMİR,URN-111,4.0,1250.0,5,İptal,
+SIP-10108,2025-11-17,Elif Aydın,bursa,URN-108,3.0,480.0,%20,,Havale/EFT
+SIP-10231,06.04.2025,Mehmet Kaya,bursa,URN-105,1.0,3950.0,,Tamamlandı,Havale/EFT
+SIP-10060,08.05.2026,Mehmet Kaya,ANKARA ,URN-105,6.0,3950.0,,Tamamlandı,Cüzdan
+SIP-10222,2025-07-16,  ahmet yılmaz ,,urn-110,1.0,590.0,5,İptal,
+SIP-10177,27.08.2026,Zeynep Çelik,İZMİR, URN-103 ,2.0,3200.0,0,İPTAL ,Kredi Kartı
+SIP-10194,22.09.2025,Burak Arslan,bursa,URN-105,-3.0,3950.0,,TAMAMLANDI,kredi kartı
+SIP-10056,2026-03-23,Ahmet Yılmaz,ANTALYA,URN-105,2.0,3950.0,%20,Tamamlandı,
+SIP-10031,2025-06-18,Emre Koç,Ankara,URN-110,1.0,590.0,%15,İptal,Cüzdan
+SIP-10152,23.02.2026,Emre Koç,BURSA,URN-104,5.0,5400.0,,İade,
+SIP-10202,26/02/2025,Zeynep Çelik,İZMİR,URN-106,6.0,640.0,10,İade,Kapıda Ödeme
+SIP-10181,2025-08-13,Selin Yıldız,ISTANBUL,URN-111,1.0,1250 TL,%20,Tamamlandı,
+SIP-10198,2025-11-15,Ahmet Yılmaz,BURSA,URN-102,1.0,"1.890,00 TL",5,tamamlandı ,Havale/EFT
+SIP-10069,25/07/2026,Emre Koç,İstanbul,URN-105,5.0,3950.0,5,iptal,Cüzdan
+SIP-10211,2026-03-04,Emre Koç,,URN-103,2.0,3200.0,15,iptal,kredi kartı
+SIP-10233,14/01/2025,Deniz Polat,,URN-112,1.0,2850.0,%15,Tamamlandı,kredi kartı
+SIP-10202,26/02/2025,Zeynep Çelik,İZMİR,URN-106,6.0,640.0,10,İade,Kapıda Ödeme
+SIP-10169,05.11.2025,Selin Yıldız,Ank.,URN-101,6.0,1450.0,15,İPTAL ,Kapıda Ödeme
+SIP-10186,11.01.2026,  ahmet yılmaz ,ANKARA ,URN-106,2.0,640.0,0,,Cüzdan
+SIP-10036,2026-10-21,Elif Aydın,İzmir,URN-104,1.0,5400.0,0,iptal,Kapıda Ödeme
+SIP-10130,23/08/2025,Selin Yıldız,BURSA, URN-104 ,4.0,-5400.0,0,,
